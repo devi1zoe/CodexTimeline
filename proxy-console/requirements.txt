@@ -1,0 +1,2 @@
+# Version verified by the local HTTP/WebSocket integration tests.
+aiohttp==3.14.3

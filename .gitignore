@@ -6,3 +6,6 @@ node_modules/
 .env.*
 *.local.json
 .codex/
+
+# Proxy captures contain raw request context; publish reviewed samples only.
+proxy-console/logs_v4/

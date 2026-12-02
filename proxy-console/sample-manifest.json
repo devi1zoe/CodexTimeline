@@ -1,0 +1,435 @@
+{
+  "format_version": 1,
+  "artifact": "redacted_existing_capture",
+  "capture_directory": "20260917_052045",
+  "source_files": {
+    "html": {
+      "name": "console.html",
+      "sha256": "2976afc871afa979768065e1cb765d5acfc483a1df8a6bb1e42a6f08486b2246"
+    },
+    "proxy_script": {
+      "name": "proxy_debug_file_v4.py",
+      "sha256": "d99b597a75e15d4f6aa598d3fa17d98da9a2c1b9f1d8659fcc17de2226db80a1"
+    }
+  },
+  "published_html": {
+    "name": "console.html",
+    "sha256": "751e3054de3c507b9a7242cb55f35b0828ebb07f0b77c9917a981ad4b922b9c3"
+  },
+  "facts": {
+    "frame_count": 14,
+    "span_count": 70,
+    "request_count": 2,
+    "server_frame_count": 12,
+    "frame_types_in_original_order": [
+      "response.create",
+      "response.create",
+      "codex.rate_limits",
+      "codex.response.metadata",
+      "response.created",
+      "response.in_progress",
+      "responsesapi.websocket_timing",
+      "response.completed",
+      "codex.rate_limits",
+      "codex.response.metadata",
+      "response.created",
+      "response.in_progress",
+      "responsesapi.websocket_timing",
+      "response.completed"
+    ],
+    "request_models": [
+      "codex-auto-review",
+      "gpt-6-astra"
+    ],
+    "all_requests_generate_false": true,
+    "completed_response_count": 2,
+    "all_completed_outputs_empty": true,
+    "weather_case": false
+  },
+  "redaction": {
+    "strategy": "Stable ordinal ID pseudonyms; explicit placeholders for private content and account values.",
+    "original_values_included": false,
+    "field_count": 92,
+    "counts_by_category": {
+      "account_limits": 40,
+      "identifier_or_opaque_state": 30,
+      "private_message_content": 2,
+      "private_metadata": 20
+    },
+    "fields": [
+      {
+        "path": "/frames/0/input/0/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/0/input/1/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/0/input/1/content/0/text",
+        "category": "private_message_content"
+      },
+      {
+        "path": "/frames/0/input/1/internal_chat_message_metadata_passthrough/content_item_kinds/0",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-codex-ws-stream-request-start-ms",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-openai-subagent",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-codex-installation-id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/thread_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/turn_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-codex-turn-metadata",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/ws_request_header_x_openai_internal_codex_responses_lite",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/session_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-codex-window-id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/0/client_metadata/x-codex-parent-thread-id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/input/0/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/1/input/1/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/1/input/1/content/0/text",
+        "category": "private_message_content"
+      },
+      {
+        "path": "/frames/1/input/1/internal_chat_message_metadata_passthrough/content_item_kinds/0",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/1/client_metadata/x-codex-turn-metadata",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/session_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/x-codex-ws-stream-request-start-ms",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/x-codex-installation-id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/ws_request_header_x_openai_internal_codex_responses_lite",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/thread_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/x-codex-window-id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/1/client_metadata/turn_id",
+        "category": "private_metadata"
+      },
+      {
+        "path": "/frames/2/plan_type",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/allowed",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/limit_reached",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/primary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/primary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/primary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/primary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/secondary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/secondary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/secondary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/rate_limits/secondary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/allowed",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/limit_reached",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/primary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/primary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/primary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/additional_rate_limits/gpt-reserve/primary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/credits/has_credits",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/credits/unlimited",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/2/credits/balance",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/3/headers/x-models-etag",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/3/headers/x-codex-turn-state",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/4/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/4/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/4/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/5/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/5/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/5/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/6/timing_metrics/response_id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/7/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/7/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/7/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/8/plan_type",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/allowed",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/limit_reached",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/primary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/primary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/primary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/primary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/secondary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/secondary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/secondary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/rate_limits/secondary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/allowed",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/limit_reached",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/primary/used_percent",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/primary/window_minutes",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/primary/reset_after_seconds",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/additional_rate_limits/gpt-reserve/primary/reset_at",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/credits/has_credits",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/credits/unlimited",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/8/credits/balance",
+        "category": "account_limits"
+      },
+      {
+        "path": "/frames/9/headers/x-models-etag",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/9/headers/x-codex-turn-state",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/10/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/10/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/10/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/11/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/11/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/11/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/12/timing_metrics/response_id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/13/response/id",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/13/response/prompt_cache_key",
+        "category": "identifier_or_opaque_state"
+      },
+      {
+        "path": "/frames/13/response/safety_identifier",
+        "category": "identifier_or_opaque_state"
+      }
+    ]
+  },
+  "limitations": [
+    "This is a redacted derivative, not the unmodified raw capture.",
+    "Original byte-count labels describe original frames, not redacted JSON length.",
+    "No model task completion or local tool execution is established by this capture."
+  ]
+}

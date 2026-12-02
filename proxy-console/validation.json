@@ -1,0 +1,30 @@
+{
+  "date_utc": "2026-12-02",
+  "python": "3.10.13",
+  "aiohttp": "3.14.3",
+  "proxy_tests": {
+    "command": "python -m unittest discover -s proxy-console/tests -v",
+    "passed": 5,
+    "failed": 0,
+    "upstream": "local synthetic aiohttp server"
+  },
+  "sample_export": {
+    "source_hashes_unchanged": true,
+    "reexport_identical": true,
+    "frame_count": 14,
+    "redacted_leaf_fields": 92
+  },
+  "browser": {
+    "engine": "Chromium",
+    "scheme": "file://",
+    "page_errors": [],
+    "external_requests": [],
+    "spans": 70,
+    "green_spans": 10,
+    "cyan_spans": 60,
+    "horizontal_overflow": false
+  },
+  "local_readme_links": "passed",
+  "live_openai_call_performed": false,
+  "model_task_success_established": false
+}
